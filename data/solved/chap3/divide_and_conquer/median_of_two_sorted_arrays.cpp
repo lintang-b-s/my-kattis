@@ -6,7 +6,7 @@ using namespace std;
 // this leetcode problem is very similiar to the median of two databases problem in my ipad notes above.
 
 // T(m,n) = T((m+n)/2) + Theta(1) = Theta(log(m+n)) case 2 master theorem
-// median_of_two_sorted_arrays is for finding k-th (1-indexed) smallest element in a[sa:] union b[sb:] (a[sa:] union b[sb:] is sorted)
+// median_of_two_sorted_arrays is for finding k-th (1-indexed) smallest element in a[sa:] union b[sb:] (a[sa:] and b[sb:] is sorted)
 int median_of_two_sorted_arrays(vector<int> &a, vector<int> &b, int m, int n, int k, int sa, int sb)
 {
 
