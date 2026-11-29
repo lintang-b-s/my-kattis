@@ -11,6 +11,7 @@ suppose not, it can be more than 3 elements with occurence of this each elements
 then the total number of elements is > 3*n/3=n (more than n)
 which contradict that the number of elements is n
 */
+
 // T(n) = 3T(n/3) + Theta(n) = Theta(nlgn) by case 2 master theorem
 vector<int> majority_element_ii(vector<int> &arr, int n, int s)
 {
@@ -145,7 +146,7 @@ vector<int> majority_element_ii(vector<int> &arr, int n, int s)
 vector<int> majorityElement(vector<int> &nums)
 {
     int n = nums.size();
-    auto res = majority_element_ii(nums, n, 0);
+    auto res = majority_element_ii(nums, n, 0); // T(n) = 3T(n/3) + Theta(n) = Theta(nlgn) by case 2 master theorem
     return res;
 }
 

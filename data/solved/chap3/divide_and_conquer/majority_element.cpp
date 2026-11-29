@@ -2,8 +2,9 @@
 using namespace std;
 
 // accepted (AC): https://leetcode.com/problems/majority-element/description/
-// here is my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view 
+// here is my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view
 
+// T(n) = 2T(n/2) + Theta(n) = Theta(nlgn) by case 2 master theorem
 pair<int, int> majority_element(vector<int> &arr, int n, int s)
 {
     if (n == 1)
@@ -12,9 +13,10 @@ pair<int, int> majority_element(vector<int> &arr, int n, int s)
     }
 
     int t = n / 2;
-    auto [a, a_c] = majority_element(arr, t, s);
-    auto [b, b_c] = majority_element(arr, n - t, s + t);
+    auto [a, a_c] = majority_element(arr, t, s);         // T(n/2)
+    auto [b, b_c] = majority_element(arr, n - t, s + t); // T(n/2)
 
+    // all loops below is Theta(n)
     int eq_count_a = 0;
     for (int i = s; i < s + n; i++)
     {
@@ -51,7 +53,7 @@ pair<int, int> majority_element(vector<int> &arr, int n, int s)
 
 int majorityElement(vector<int> &nums)
 {
-    auto [maj, maj_c] = majority_element(nums, nums.size(), 0);
+    auto [maj, maj_c] = majority_element(nums, nums.size(), 0); // T(n)=2T(n/2)+Theta(n) = Theta(nlgn) by case 2 master theorem
     return maj;
 }
 
