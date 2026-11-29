@@ -2,7 +2,7 @@
 using namespace std;
 
 // accepted (AC): https://leetcode.com/problems/majority-element-ii/description/
-// here is my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view
+// my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view
 // this "majority element ii" is similiar to majority element in my notes above
 
 /*

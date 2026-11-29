@@ -2,7 +2,7 @@
 using namespace std;
 
 // accepted (AC): https://leetcode.com/problems/majority-element/description/
-// here is my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view
+//  my ipad notes on "majority element" divide and conquer algorithm (page 27-31): https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view
 
 // T(n) = 2T(n/2) + Theta(n) = Theta(nlgn) by case 2 master theorem
 pair<int, int> majority_element(vector<int> &arr, int n, int s)
