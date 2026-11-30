@@ -45,7 +45,7 @@ void fft(vector<cd> &a, bool invert)
     }
 }
 
-// multiply computes polynomial multiplication with fourier transform method in O(nlgn) time
+// multiply computes polynomial multiplication with fast fourier transform method in O(nlgn) time
 vector<ll> multiply(vector<ll> const &a, vector<ll> const &b)
 {
     vector<cd> fa(a.begin(), a.end()), fb(b.begin(), b.end());

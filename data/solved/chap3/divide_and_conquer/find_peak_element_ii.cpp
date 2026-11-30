@@ -2,7 +2,8 @@
 using namespace std;
 // accepted (AC): https://leetcode.com/problems/find-a-peak-element-ii/
 
-// O(m*log(n)) kita divide and conquer column dari matrixnya, per level recursion divide column jadi 2
+// T(m,n)= 2T(m,n/2) + O(m) = O(m*log(n)) by substitution method (using guess T(m,n) <= 2*d*mlog(n) for some positive constant d)
+// kita divide and conquer column dari matrixnya, per level recursion divide column jadi 2
 pair<int, int> pecah_belah_dan_kuasai(vector<vector<int>> &grid, int l_col, int r_col, int m)
 {
     int n = r_col - l_col + 1;
