@@ -7,6 +7,8 @@ const int MAX_FIGURINE_WEIGHT = 60001;
 using cd = complex<long double>;
 const long double PI = acos(-1);
 
+// accepted (AC): https://leetcode.com/problems/multiply-strings/description/
+
 // code for fft below adapted from: https://cp-algorithms.com/algebra/fft.html
 // my ipad notes for fast fourier transform: https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view?usp=sharing
 

@@ -1,6 +1,8 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+// accepted (AC): https://leetcode.com/problems/the-skyline-problem/
+
 vector<vector<int>> merge(vector<vector<int>> &a, vector<vector<int>> &b)
 {
     vector<vector<int>> c;
