@@ -1,13 +1,13 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-11-24T14:37:07.945331+00:00",
+  "fetchedAt": "2026-12-01T06:16:37.289970+00:00",
   "problems": [
     {
       "id": "classy",
       "name": "A Classy Problem",
       "link": "https://open.kattis.com/problems/classy",
-      "difficulty": 2.7,
+      "difficulty": 2.8,
       "category": "2.2h, Sorting, Harder",
       "languages": [
         "C++"
@@ -40,7 +40,7 @@
       "id": "aplusb",
       "name": "A+B Problem",
       "link": "https://open.kattis.com/problems/aplusb",
-      "difficulty": 5.2,
+      "difficulty": 5.1,
       "category": "",
       "languages": [
         "C++"
@@ -103,6 +103,17 @@
       "firstAcceptedAt": "2026-01-02T15:23:08+07:00"
     },
     {
+      "id": "alicedigital",
+      "name": "Alice in the Digital World",
+      "link": "https://open.kattis.com/problems/alicedigital",
+      "difficulty": 3.0,
+      "category": "3.5a, 1D Range Sum",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-01T13:03:14+07:00"
+    },
+    {
       "id": "dream",
       "name": "All Just A Dream",
       "link": "https://open.kattis.com/problems/dream",
@@ -117,7 +128,7 @@
       "id": "alphabetanimals",
       "name": "Alphabet Animals",
       "link": "https://open.kattis.com/problems/alphabetanimals",
-      "difficulty": 3.0,
+      "difficulty": 3.4,
       "category": "2.4a, Graph Data Structures",
       "languages": [
         "C++"
@@ -238,7 +249,7 @@
       "id": "bread",
       "name": "Bread Sorting",
       "link": "https://open.kattis.com/problems/bread",
-      "difficulty": 3.5,
+      "difficulty": 3.4,
       "category": "2.2i, Special Sorting",
       "languages": [
         "C++"
@@ -326,7 +337,7 @@
       "id": "cd",
       "name": "CD",
       "link": "https://open.kattis.com/problems/cd",
-      "difficulty": 2.2,
+      "difficulty": 2.1,
       "category": "2.3d, Hash Table (set), E",
       "languages": [
         "C++"
@@ -337,7 +348,7 @@
       "id": "chopwood",
       "name": "Chopping Wood",
       "link": "https://open.kattis.com/problems/chopwood",
-      "difficulty": 3.0,
+      "difficulty": 2.9,
       "category": "2.4a, Graph Data Structures",
       "languages": [
         "C++"
@@ -359,7 +370,7 @@
       "id": "closestpair2",
       "name": "Closest Pair",
       "link": "https://open.kattis.com/problems/closestpair2",
-      "difficulty": 5.2,
+      "difficulty": 5.3,
       "category": "",
       "languages": [
         "C++"
@@ -392,7 +403,7 @@
       "id": "beepers",
       "name": "Collecting Beepers",
       "link": "https://open.kattis.com/problems/beepers",
-      "difficulty": 3.3,
+      "difficulty": 3.1,
       "category": "3.5f, TSP",
       "languages": [
         "C++"
@@ -557,7 +568,7 @@
       "id": "dobra",
       "name": "Dobra",
       "link": "https://open.kattis.com/problems/dobra",
-      "difficulty": 2.4,
+      "difficulty": 2.5,
       "category": "3.2n, Backtracking, Harder",
       "languages": [
         "C++"
@@ -678,7 +689,7 @@
       "id": "falling",
       "name": "Falling Mugs",
       "link": "https://open.kattis.com/problems/falling",
-      "difficulty": 3.7,
+      "difficulty": 3.6,
       "category": "3.2k, Math Simulation, H",
       "languages": [
         "C++"
@@ -700,7 +711,7 @@
       "id": "ferryloading3",
       "name": "Ferry Loading III",
       "link": "https://open.kattis.com/problems/ferryloading3",
-      "difficulty": 4.0,
+      "difficulty": 3.9,
       "category": "2.2o, List/Queue/Deque",
       "languages": [
         "C++"
@@ -722,7 +733,7 @@
       "id": "figurinefigures",
       "name": "Figurine Figures",
       "link": "https://open.kattis.com/problems/figurinefigures",
-      "difficulty": 6.9,
+      "difficulty": 6.7,
       "category": "",
       "languages": [
         "C++"
@@ -998,7 +1009,7 @@
       "id": "height",
       "name": "Height Ordering",
       "link": "https://open.kattis.com/problems/height",
-      "difficulty": 1.5,
+      "difficulty": 1.6,
       "category": "2.2f, Sorting, Easier",
       "languages": [
         "C++"
@@ -1097,7 +1108,7 @@
       "id": "jupiter",
       "name": "Jupiter Orbiter",
       "link": "https://open.kattis.com/problems/jupiter",
-      "difficulty": 6.4,
+      "difficulty": 6.5,
       "category": "8.4a, Network Flow, Standard",
       "languages": [
         "C++"
@@ -1141,7 +1152,7 @@
       "id": "knigsoftheforest",
       "name": "Knigs of the Forest",
       "link": "https://open.kattis.com/problems/knigsoftheforest",
-      "difficulty": 3.4,
+      "difficulty": 3.2,
       "category": "2.3a, Priority Queue",
       "languages": [
         "C++"
@@ -1174,7 +1185,7 @@
       "id": "mali",
       "name": "Mali",
       "link": "https://open.kattis.com/problems/mali",
-      "difficulty": 3.4,
+      "difficulty": 3.5,
       "category": "2.2i, Special Sorting",
       "languages": [
         "C++"
@@ -1218,7 +1229,7 @@
       "id": "moviecollection",
       "name": "Movie Collection",
       "link": "https://open.kattis.com/problems/moviecollection",
-      "difficulty": 2.8,
+      "difficulty": 2.9,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
@@ -1383,12 +1394,23 @@
       "id": "polymul2",
       "name": "Polynomial Multiplication 2",
       "link": "https://open.kattis.com/problems/polymul2",
-      "difficulty": 4.5,
+      "difficulty": 4.4,
       "category": "9.fast, Fast Fourier Trans",
       "languages": [
         "C++"
       ],
       "firstAcceptedAt": "2026-11-23T18:50:54+07:00"
+    },
+    {
+      "id": "purplerain",
+      "name": "Purple Rain",
+      "link": "https://open.kattis.com/problems/purplerain",
+      "difficulty": 3.6,
+      "category": "3.5a, 1D Range Sum",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-01T09:52:56+07:00"
     },
     {
       "id": "quickbrownfox",
@@ -1411,6 +1433,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-01-31T09:14:34+07:00"
+    },
+    {
+      "id": "commercials",
+      "name": "Radio Commercials",
+      "link": "https://open.kattis.com/problems/commercials",
+      "difficulty": 1.7,
+      "category": "3.5a, 1D Range Sum",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-01T10:14:53+07:00"
     },
     {
       "id": "railroad",
@@ -1490,6 +1523,17 @@
       "firstAcceptedAt": "2026-08-09T09:27:25+07:00"
     },
     {
+      "id": "sellingspatulas",
+      "name": "Selling Spatulas",
+      "link": "https://open.kattis.com/problems/sellingspatulas",
+      "difficulty": 5.7,
+      "category": "3.5a, 1D Range Sum",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-01T11:56:38+07:00"
+    },
+    {
       "id": "server",
       "name": "Server",
       "link": "https://open.kattis.com/problems/server",
@@ -1537,12 +1581,23 @@
       "id": "shoppingmalls",
       "name": "Shopping Malls",
       "link": "https://open.kattis.com/problems/shoppingmalls",
-      "difficulty": 3.4,
+      "difficulty": 3.3,
       "category": "4.4g, SSSP, Dijkstra, Harder",
       "languages": [
         "C++"
       ],
       "firstAcceptedAt": "2026-01-27T12:13:45+07:00"
+    },
+    {
+      "id": "shortsell",
+      "name": "Short Sell",
+      "link": "https://open.kattis.com/problems/shortsell",
+      "difficulty": 3.3,
+      "category": "3.5a, 1D Range Sum",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-01T10:51:57+07:00"
     },
     {
       "id": "sidewayssorting",
@@ -1559,7 +1614,7 @@
       "id": "sim",
       "name": "Sim",
       "link": "https://open.kattis.com/problems/sim",
-      "difficulty": 2.8,
+      "difficulty": 2.9,
       "category": "2.2o, List/Queue/Deque",
       "languages": [
         "C++"
@@ -1603,7 +1658,7 @@
       "id": "snappereasy",
       "name": "Snapper Chain (Easy)",
       "link": "https://open.kattis.com/problems/snappereasy",
-      "difficulty": 2.3,
+      "difficulty": 2.2,
       "category": "2.2j, Bit Manipulation",
       "languages": [
         "C++"
@@ -1658,7 +1713,7 @@
       "id": "srednji",
       "name": "Srednji",
       "link": "https://open.kattis.com/problems/srednji",
-      "difficulty": 2.6,
+      "difficulty": 2.7,
       "category": "2.3j, Balanced BST (map)",
       "languages": [
         "C++"
@@ -1702,7 +1757,7 @@
       "id": "supercomputer",
       "name": "Supercomputer",
       "link": "https://open.kattis.com/problems/supercomputer",
-      "difficulty": 2.7,
+      "difficulty": 2.8,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
@@ -1757,7 +1812,7 @@
       "id": "texassummers",
       "name": "Texas Summers",
       "link": "https://open.kattis.com/problems/texassummers",
-      "difficulty": 3.2,
+      "difficulty": 3.3,
       "category": "4.4e, SSSP, Dijkstra, Easier",
       "languages": [
         "C++"
@@ -1801,7 +1856,7 @@
       "id": "toys",
       "name": "Toys",
       "link": "https://open.kattis.com/problems/toys",
-      "difficulty": 3.4,
+      "difficulty": 3.3,
       "category": "3.2l, Josephus Problem",
       "languages": [
         "C++"
@@ -1856,7 +1911,7 @@
       "id": "tricktreat",
       "name": "Trick or Treat",
       "link": "https://open.kattis.com/problems/tricktreat",
-      "difficulty": 3.2,
+      "difficulty": 3.1,
       "category": "3.3c, Ternary Search & Others",
       "languages": [
         "C++"
@@ -1900,7 +1955,7 @@
       "id": "veci",
       "name": "Veci",
       "link": "https://open.kattis.com/problems/veci",
-      "difficulty": 1.4,
+      "difficulty": 1.5,
       "category": "3.2f, Iterative (Permutation)",
       "languages": [
         "C++"
@@ -1966,7 +2021,7 @@
       "id": "worstweather",
       "name": "Worst Weather Ever",
       "link": "https://open.kattis.com/problems/worstweather",
-      "difficulty": 5.5,
+      "difficulty": 5.6,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
