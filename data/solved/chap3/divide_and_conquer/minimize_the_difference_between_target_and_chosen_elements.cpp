@@ -10,15 +10,9 @@ const long double PI = acos(-1);
 
 // accepted (AC): https://leetcode.com/problems/minimize-the-difference-between-target-and-chosen-elements/description/
 
-
 // code for fft below adapted from: https://cp-algorithms.com/algebra/fft.html
 // my ipad notes for fast fourier transform: https://drive.google.com/file/d/1Pl6qEFNHvDfuBrbxxZSYLx5VqseJ__wi/view?usp=sharing
 
-// fft fast fourier transform
-// computes the point-values representation of polynomial from coefficient representation
-// utilise complex (2n)th roots of unity to get the  point-values representation of polynomial.
-// if invert=true, then it computes inverse fast fourier transform, which is computes coefficient representation from point-values representation
-// O(nlgn) time
 int reverse(int num, int lg_n)
 {
     int res = 0;
@@ -30,6 +24,11 @@ int reverse(int num, int lg_n)
     return res;
 }
 
+// fft fast fourier transform
+// computes the point-values representation of polynomial from coefficient representation
+// utilise complex (2n)th roots of unity to get the  point-values representation of polynomial.
+// if invert=true, then it computes inverse fast fourier transform, which is computes coefficient representation from point-values representation
+// O(nlgn) time
 void fft(vector<cd> &a, bool invert)
 {
     int n = a.size();
@@ -98,7 +97,8 @@ vector<int> fft_convolution(vector<int> const &a, vector<int> const &b)
     return result;
 }
 
-// O(log(m)*max_sum*log(max_sum)), max_sum=4900
+// T(m,max_sum)= T(m/2,max_sum)+ O(max_sum*log(max_sum)) = O(log(m)*max_sum*log(max_sum)) by substitution method (using guess T(m,max_sum)<=d*max_sum*log(max_sum)*log(m))
+// max_sum=4900
 vector<int> divide_and_conquer_convolution(vector<vector<int>> &mat, int low, int high)
 {
     if (high == low)

@@ -131,6 +131,8 @@ int main()
     auto d1 = string_to_decimal(num1);
     auto d2 = string_to_decimal(num2);
 
+    // if you notice, the grade school integer multiplication algorithm is similiar to high school polynomial multiplication algorithm
+    // the only difference is that the elementary school integer multiplication algorithm involves carries.
     auto d = fft_multiply(d1, d2); // O(nlgn)
     string res = "";
     ll carry = 0;
