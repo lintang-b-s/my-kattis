@@ -6,7 +6,7 @@ typedef long long ll;
 // https://open.kattis.com/problems/sellingspatulas?tab=metadata
 
 // this is maximum subarray problem
-// my ipad notes for maximum subarray problem using divide and conquer solution (adapted from CLRS 3rd ed):  https://drive.google.com/file/d/1nPce4DE71YqjNkrnUXyl73HI0_I4C3tX/view?usp=sharing
+// my ipad notes for solving maximum subarray problem using divide and conquer solution (adapted from CLRS 3rd ed):  https://drive.google.com/file/d/1nPce4DE71YqjNkrnUXyl73HI0_I4C3tX/view?usp=sharing
 const int INF = 1e9;
 struct triple
 {
@@ -93,7 +93,7 @@ int main()
             cin >> menit >> cuan;
             cuan_sutil[menit] += llround(cuan * 100);
         }
-        
+
         auto cuan_sutil_maksimal = find_minOrMax_subarray(cuan_sutil, 0, 1439, true); // O(nlgn)
         if (cuan_sutil_maksimal.sum <= 0)
         {
