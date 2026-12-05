@@ -38,7 +38,7 @@ double total_jarak_mobil_mobil_maung(double t, vector<pair<double, double>> &mob
 double ternary_search(vector<pair<double, double>> &mobils_maungnya_wowok, double lo, double hi)
 {
     while (fabs(hi - lo) > EPS)
-    {// O(log((hi-lo)/eps))
+    { // O(log((hi-lo)/eps)*n)
         double delta = (hi - lo) / 3.0;
         double m1 = lo + delta;
         double m2 = hi - delta;
