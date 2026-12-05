@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-01T06:16:37.289970+00:00",
+  "fetchedAt": "2026-12-05T05:35:44.238453+00:00",
   "problems": [
     {
       "id": "classy",
@@ -51,7 +51,7 @@
       "id": "a1paper",
       "name": "A1 Paper",
       "link": "https://open.kattis.com/problems/a1paper",
-      "difficulty": 4.6,
+      "difficulty": 4.5,
       "category": "3.3c, Ternary Search & Others",
       "languages": [
         "C++"
@@ -62,7 +62,7 @@
       "id": "abinitio",
       "name": "Ab Initio",
       "link": "https://open.kattis.com/problems/abinitio",
-      "difficulty": 6.0,
+      "difficulty": 5.9,
       "category": "2.4a, Graph Data Structures",
       "languages": [
         "C++"
@@ -172,7 +172,7 @@
       "id": "baloni",
       "name": "Baloni",
       "link": "https://open.kattis.com/problems/baloni",
-      "difficulty": 2.5,
+      "difficulty": 2.6,
       "category": "2.2a, 1D Array, Medium",
       "languages": [
         "C++"
@@ -293,7 +293,7 @@
       "id": "candydivision",
       "name": "Candy Division",
       "link": "https://open.kattis.com/problems/candydivision",
-      "difficulty": 2.7,
+      "difficulty": 2.6,
       "category": "2.3i, Balanced BST (set)",
       "languages": [
         "C++"
@@ -310,6 +310,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-02-01T12:15:44+07:00"
+    },
+    {
+      "id": "cantor",
+      "name": "Cantor",
+      "link": "https://open.kattis.com/problems/cantor",
+      "difficulty": 2.7,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-04T10:10:23+07:00"
     },
     {
       "id": "carvet",
@@ -337,12 +348,23 @@
       "id": "cd",
       "name": "CD",
       "link": "https://open.kattis.com/problems/cd",
-      "difficulty": 2.1,
+      "difficulty": 2.0,
       "category": "2.3d, Hash Table (set), E",
       "languages": [
         "C++"
       ],
       "firstAcceptedAt": "2026-01-06T17:06:53+07:00"
+    },
+    {
+      "id": "ceiling",
+      "name": "Ceiling Function",
+      "link": "https://open.kattis.com/problems/ceiling",
+      "difficulty": 1.8,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-05T10:40:20+07:00"
     },
     {
       "id": "chopwood",
@@ -359,7 +381,7 @@
       "id": "circuitmath",
       "name": "Circuit Math",
       "link": "https://open.kattis.com/problems/circuitmath",
-      "difficulty": 2.1,
+      "difficulty": 2.0,
       "category": "2.2n, Stack-based Problems",
       "languages": [
         "C++"
@@ -370,7 +392,7 @@
       "id": "closestpair2",
       "name": "Closest Pair",
       "link": "https://open.kattis.com/problems/closestpair2",
-      "difficulty": 5.3,
+      "difficulty": 5.2,
       "category": "",
       "languages": [
         "C++"
@@ -392,7 +414,7 @@
       "id": "closestsums",
       "name": "Closest Sums",
       "link": "https://open.kattis.com/problems/closestsums",
-      "difficulty": 2.1,
+      "difficulty": 2.0,
       "category": "3.2b, Iterative (Two Loops), E",
       "languages": [
         "C++"
@@ -546,7 +568,7 @@
       "id": "delimitersoup",
       "name": "Delimiter Soup",
       "link": "https://open.kattis.com/problems/delimitersoup",
-      "difficulty": 1.6,
+      "difficulty": 1.7,
       "category": "2.2n, Stack-based Problems",
       "languages": [
         "C++"
@@ -579,7 +601,7 @@
       "id": "dominos",
       "name": "Dominos",
       "link": "https://open.kattis.com/problems/dominos",
-      "difficulty": 3.6,
+      "difficulty": 3.7,
       "category": "4.2g, Finding SCCs",
       "languages": [
         "C++"
@@ -675,6 +697,17 @@
       "firstAcceptedAt": "2026-01-06T17:38:53+07:00"
     },
     {
+      "id": "euclideantsp",
+      "name": "Euclidean TSP",
+      "link": "https://open.kattis.com/problems/euclideantsp",
+      "difficulty": 2.2,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-05T09:15:53+07:00"
+    },
+    {
       "id": "evenup",
       "name": "Even Up Solitaire",
       "link": "https://open.kattis.com/problems/evenup",
@@ -689,7 +722,7 @@
       "id": "falling",
       "name": "Falling Mugs",
       "link": "https://open.kattis.com/problems/falling",
-      "difficulty": 3.6,
+      "difficulty": 3.7,
       "category": "3.2k, Math Simulation, H",
       "languages": [
         "C++"
@@ -778,7 +811,7 @@
       "id": "flexible",
       "name": "Flexible Spaces",
       "link": "https://open.kattis.com/problems/flexible",
-      "difficulty": 1.7,
+      "difficulty": 1.6,
       "category": "3.2h, Try All Answers",
       "languages": [
         "C++"
@@ -844,7 +877,7 @@
       "id": "fruitbaskets",
       "name": "Fruit Baskets",
       "link": "https://open.kattis.com/problems/fruitbaskets",
-      "difficulty": 3.8,
+      "difficulty": 3.7,
       "category": "3.2n, Backtracking, Harder",
       "languages": [
         "C++"
@@ -877,7 +910,7 @@
       "id": "throwns",
       "name": "Game of Throwns",
       "link": "https://open.kattis.com/problems/throwns",
-      "difficulty": 1.7,
+      "difficulty": 1.8,
       "category": "2.2m, Stack",
       "languages": [
         "C++"
@@ -899,7 +932,7 @@
       "id": "geppetto",
       "name": "Geppetto",
       "link": "https://open.kattis.com/problems/geppetto",
-      "difficulty": 1.6,
+      "difficulty": 1.7,
       "category": "3.2g, Iterative (Combination)",
       "languages": [
         "C++"
@@ -1042,7 +1075,7 @@
       "id": "integerlists",
       "name": "Integer Lists",
       "link": "https://open.kattis.com/problems/integerlists",
-      "difficulty": 2.5,
+      "difficulty": 2.6,
       "category": "2.2o, List/Queue/Deque",
       "languages": [
         "C++"
@@ -1059,6 +1092,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-07-11T19:09:59+07:00"
+    },
+    {
+      "id": "jewelrybox",
+      "name": "Jewelry Box",
+      "link": "https://open.kattis.com/problems/jewelrybox",
+      "difficulty": 1.7,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-04T16:10:51+07:00"
     },
     {
       "id": "joinstrings",
@@ -1152,7 +1196,7 @@
       "id": "knigsoftheforest",
       "name": "Knigs of the Forest",
       "link": "https://open.kattis.com/problems/knigsoftheforest",
-      "difficulty": 3.2,
+      "difficulty": 3.1,
       "category": "2.3a, Priority Queue",
       "languages": [
         "C++"
@@ -1284,7 +1328,7 @@
       "id": "numbertree",
       "name": "Numbers On a Tree",
       "link": "https://open.kattis.com/problems/numbertree",
-      "difficulty": 2.0,
+      "difficulty": 2.1,
       "category": "2.3a, Priority Queue",
       "languages": [
         "C++"
@@ -1457,6 +1501,17 @@
       "firstAcceptedAt": "2026-01-13T12:36:42+07:00"
     },
     {
+      "id": "reconnaissance",
+      "name": "Reconnaissance",
+      "link": "https://open.kattis.com/problems/reconnaissance",
+      "difficulty": 3.0,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-04T17:12:47+07:00"
+    },
+    {
       "id": "recount",
       "name": "Recount",
       "link": "https://open.kattis.com/problems/recount",
@@ -1493,7 +1548,7 @@
       "id": "roberthood",
       "name": "Robert Hood",
       "link": "https://open.kattis.com/problems/roberthood",
-      "difficulty": 2.6,
+      "difficulty": 2.5,
       "category": "7.3b, Polygon, Harder",
       "languages": [
         "C++"
@@ -1867,7 +1922,7 @@
       "id": "transportation",
       "name": "Transportation Delegation",
       "link": "https://open.kattis.com/problems/transportation",
-      "difficulty": 4.6,
+      "difficulty": 4.5,
       "category": "8.4b, Network Flow, Variants",
       "languages": [
         "C++"
@@ -2049,6 +2104,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2025-12-10T20:42:34+07:00"
+    },
+    {
+      "id": "zipline",
+      "name": "Zipline",
+      "link": "https://open.kattis.com/problems/zipline",
+      "difficulty": 3.2,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-05T08:01:24+07:00"
     }
   ]
 }
