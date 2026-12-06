@@ -61,7 +61,7 @@ triple find_minOrMax_subarray(vector<ll> &a, int low, int high, bool max)
     auto left = find_minOrMax_subarray(a, low, mid, max);                 // T(n/2)
     auto right = find_minOrMax_subarray(a, mid + 1, high, max);           // T(n/2)
     auto cross = find_minOrMax_crossing_subarray(a, low, mid, high, max); // O(n)
-    // maximum (or minimum) subarray either the maximum (or minimum subarray) in A[low...mid], A[mid+1....high], or subarray of A crossing the mid.
+    // maximum (or minimum) subarray either the maximum subarray (or minimum subarray)  in A[low...mid], A[mid+1....high], or subarray of A crossing the mid.
     return winner(winner(left, right, max), cross, max);
 }
 

@@ -32,8 +32,7 @@ bool investasi_menguntungkan(vector<ll> &profits, vector<ll> &costs, ll d, ll M)
 ll bsta_hari_cuan(vector<ll> &profits, vector<ll> &costs, ll M)
 {
     int n = profits.size();
-
-    ll low = 0, high = (ll)3 * (ll) 1e9;
+    ll low = 0, high = (ll)3 * (ll)1e9;
     ll hari_menguntungkan = 0;
     while (abs(high - low) > 1)
     { // O(log(high))
@@ -66,4 +65,3 @@ int main()
 
     cout << bsta_hari_cuan(profits, costs, M) << endl;
 }
-
