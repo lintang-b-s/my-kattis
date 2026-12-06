@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-05T05:35:44.238453+00:00",
+  "fetchedAt": "2026-12-06T12:18:11.140849+00:00",
   "problems": [
     {
       "id": "classy",
@@ -40,7 +40,7 @@
       "id": "aplusb",
       "name": "A+B Problem",
       "link": "https://open.kattis.com/problems/aplusb",
-      "difficulty": 5.1,
+      "difficulty": 5.0,
       "category": "",
       "languages": [
         "C++"
@@ -183,7 +183,7 @@
       "id": "basicinterpreter",
       "name": "BASIC Interpreter",
       "link": "https://open.kattis.com/problems/basicinterpreter",
-      "difficulty": 4.6,
+      "difficulty": 4.5,
       "category": "2.3h, Hash Table (map), H",
       "languages": [
         "C++"
@@ -568,7 +568,7 @@
       "id": "delimitersoup",
       "name": "Delimiter Soup",
       "link": "https://open.kattis.com/problems/delimitersoup",
-      "difficulty": 1.7,
+      "difficulty": 1.6,
       "category": "2.2n, Stack-based Problems",
       "languages": [
         "C++"
@@ -719,6 +719,17 @@
       "firstAcceptedAt": "2025-12-11T13:25:03+07:00"
     },
     {
+      "id": "expeditiouscubing",
+      "name": "Expeditious Cubing",
+      "link": "https://open.kattis.com/problems/expeditiouscubing",
+      "difficulty": 4.5,
+      "category": "",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-06T19:06:26+07:00"
+    },
+    {
       "id": "falling",
       "name": "Falling Mugs",
       "link": "https://open.kattis.com/problems/falling",
@@ -733,7 +744,7 @@
       "id": "fenwick",
       "name": "Fenwick Tree",
       "link": "https://open.kattis.com/problems/fenwick",
-      "difficulty": 3.3,
+      "difficulty": 3.2,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
@@ -993,6 +1004,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-01-06T23:07:47+07:00"
+    },
+    {
+      "id": "grazedgrains",
+      "name": "Grazed Grains",
+      "link": "https://open.kattis.com/problems/grazedgrains",
+      "difficulty": 2.2,
+      "category": "3.3c, Ternary Search & Others",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-05T21:33:59+07:00"
     },
     {
       "id": "greetingcard",
@@ -1325,6 +1347,17 @@
       "firstAcceptedAt": "2026-07-14T23:29:46+07:00"
     },
     {
+      "id": "speed",
+      "name": "Need for Speed",
+      "link": "https://open.kattis.com/problems/speed",
+      "difficulty": 3.0,
+      "category": "3.3b, Bisection and BSTA, E",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-05T23:03:20+07:00"
+    },
+    {
       "id": "numbertree",
       "name": "Numbers On a Tree",
       "link": "https://open.kattis.com/problems/numbertree",
@@ -1537,7 +1570,7 @@
       "id": "roadtosavings",
       "name": "Road To Savings",
       "link": "https://open.kattis.com/problems/roadtosavings",
-      "difficulty": 3.8,
+      "difficulty": 3.7,
       "category": "",
       "languages": [
         "C++"
@@ -1900,7 +1933,7 @@
       "id": "thekingofthenorth",
       "name": "The King of the North",
       "link": "https://open.kattis.com/problems/thekingofthenorth",
-      "difficulty": 4.6,
+      "difficulty": 4.5,
       "category": "8.4b, Network Flow, Variants",
       "languages": [
         "C++"
