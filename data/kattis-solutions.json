@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-07T02:33:16.311235+00:00",
+  "fetchedAt": "2026-12-07T05:17:20.849165+00:00",
   "problems": [
     {
       "id": "classy",
@@ -1730,6 +1730,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-01-18T02:33:06+07:00"
+    },
+    {
+      "id": "slalom2",
+      "name": "Slalom 2",
+      "link": "https://open.kattis.com/problems/slalom2",
+      "difficulty": 4.8,
+      "category": "3.3b, Bisection and BSTA, E",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-07T11:56:54+07:00"
     },
     {
       "id": "smallschedule",
