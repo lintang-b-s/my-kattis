@@ -80,7 +80,7 @@ int main()
         cin >> op >> a >> b;
         if (op == '?')
         {
-            if (uf.isSameSet(a, b))
+            if (uf.isSameSet(a, b)) // amortized O(α(n))
             {
                 cout << "yes\n";
             }
@@ -91,7 +91,7 @@ int main()
         }
         else
         {
-            uf.unionSet(a, b);
+            uf.unionSet(a, b); // amortized O(α(n))
         }
     }
 }

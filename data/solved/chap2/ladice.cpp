@@ -93,13 +93,13 @@ int main()
         cin >> a >> b;
         items[i].a = a;
         items[i].b = b;
-        if (lacis.sizeOfSet(a) == 0 && lacis.sizeOfSet(b) == 0)
+        if (lacis.sizeOfSet(a) == 0 && lacis.sizeOfSet(b) == 0) // amortized O(α(n))
         {
             cout << "SMECE\n";
             continue;
         }
-        lacis.unionSet(a, b);
+        lacis.unionSet(a, b); // amortized O(α(n))
         cout << "LADICA\n";
-        lacis.decrementSetSize(a);
+        lacis.decrementSetSize(a); // amortized O(α(n))
     }
 }
