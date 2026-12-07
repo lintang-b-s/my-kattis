@@ -35,7 +35,7 @@ bool f(ll x, ll t, vector<monyet> monyets1, vector<monyet> monyets2)
 
 ll bsta_waktu_kedatangan_monyet2(vector<monyet> monyets1, vector<monyet> monyets2, ll lo, ll hi, ll t)
 {
-    while ((hi - lo) > 1)
+    while ((hi - lo) > 1) // O(log(hi-lo))
     {
         ll mid = lo + (hi - lo) / 2;
         if (f(mid, t, monyets1, monyets2))
@@ -62,7 +62,7 @@ int main()
     for (int i = 0; i < n; i++)
     {
         cin >> monyets1[i].a >> monyets1[i].b;
-        tm1 = min(tm1, monyets1[i].a + monyets1[i].b);
+        tm1 = min(tm1, monyets1[i].a);
     }
     int m;
     cin >> m;
