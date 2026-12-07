@@ -2,7 +2,6 @@
 using namespace std;
 typedef vector<int> vi;
 
-// thought process: https://drive.google.com/file/d/1CscD97idm3cSYnmHi3dLQL0b788F7jPG/view?usp=sharing
 
 // adapted from: https://github.com/stevenhalim/cpbook-code/blob/master/ch2/ourown/unionfind_ds.cpp
 // disjoint set union forests data structure
