@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-07T05:17:20.849165+00:00",
+  "fetchedAt": "2026-12-07T09:02:33.362069+00:00",
   "problems": [
     {
       "id": "classy",
@@ -1259,6 +1259,17 @@
       "firstAcceptedAt": "2025-12-09T15:59:34+07:00"
     },
     {
+      "id": "massivecardgame",
+      "name": "Massive Card Game",
+      "link": "https://open.kattis.com/problems/massivecardgame",
+      "difficulty": 2.2,
+      "category": "3.3a, Binary Search",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-07T14:48:57+07:00"
+    },
+    {
       "id": "mazemovement",
       "name": "Maze Movement",
       "link": "https://open.kattis.com/problems/mazemovement",
@@ -1895,6 +1906,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-11-21T18:17:51+07:00"
+    },
+    {
+      "id": "synchronizinglists",
+      "name": "Synchronizing Lists",
+      "link": "https://open.kattis.com/problems/synchronizinglists",
+      "difficulty": 1.5,
+      "category": "3.3a, Binary Search",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-07T15:48:07+07:00"
     },
     {
       "id": "tautology",
