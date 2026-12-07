@@ -2,6 +2,25 @@
 using namespace std;
 typedef long long ll;
 
+// https://cp-algorithms.com/num_methods/binary_search.html
+int pencarian_biner(vector<int> &arr, int x, bool afkh_lower_bound)
+{ // O(logn)
+    int l = -1, r = arr.size();
+    while (r - l > 1) // loop invariant (afkh_lower_bound=true): arr[l] < x <= arr[r]
+    {                 // loop invariant (afkh_lower_bound=false): arr[l] <= x < arr[r]
+        int m = l + (r - l) / 2;
+        if ((afkh_lower_bound && arr[m] >= x) || (!afkh_lower_bound && arr[m] > x))
+        {
+            r = m;
+        }
+        else
+        {
+            l = m;
+        }
+    }
+    return r;
+}
+
 int main()
 {
     int n, m;
@@ -19,31 +38,12 @@ int main()
 
     sort(paint_sizes.begin(), paint_sizes.end());
 
-    auto my_upper_bound = [](vector<int> &arr, int k)
-    {
-        int l = 0, r = arr.size() - 1;
-        int ans = -1;
-        while (l <= r)
-        {
-            int m = (l + r) / 2;
-            if (arr[m] >= k)
-            {
-                ans = m;
-                r = m - 1;
-            }
-            else
-            {
-                l = m + 1;
-            }
-        }
-
-        return ans;
-    };
+    
 
     ll sisa = 0;
     for (auto jp : joe_paint_needs)
     { // O(m*log n)
-        int j = my_upper_bound(paint_sizes, jp);
+        int j = pencarian_biner(paint_sizes, jp, true);
         sisa += paint_sizes[j] - jp;
     }
     cout << sisa << endl;

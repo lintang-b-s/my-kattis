@@ -4,25 +4,23 @@ using namespace std;
 typedef long long ll;
 
 // https://open.kattis.com/problems/hindex
-ll bn_upper_bound(vector<ll> &arr, ll h)
-{
-    int l = 0, r = arr.size() - 1;
-    ll j = arr.size();
-    while (l <= r)
-    {
-        ll m = (l + r) / 2;
-        if (arr[m] >= h)
+// https://cp-algorithms.com/num_methods/binary_search.html
+ll pencarian_biner(vector<ll> &arr, ll x, bool afkh_lower_bound)
+{ // O(logn)
+    ll l = -1, r = arr.size();
+    while (r - l > 1) // loop invariant (afkh_lower_bound=true): arr[l] < x <= arr[r]
+    {                 // loop invariant (afkh_lower_bound=false): arr[l] <= x < arr[r]
+        ll m = l + (r - l) / 2;
+        if ((afkh_lower_bound && arr[m] >= x) || (!afkh_lower_bound && arr[m] > x))
         {
-            j = m;
-            r = m - 1;
+            r = m;
         }
         else
         {
-            l = m + 1;
+            l = m;
         }
     }
-
-    return j;
+    return r;
 }
 
 int main()
@@ -42,7 +40,7 @@ int main()
     ll h_index = 0;
     for (int h = 0; h <= n; h++)
     { // O(n*logn)
-        ll j = bn_upper_bound(arr, h);
+        ll j = pencarian_biner(arr, h, true);
         if ((n - j) >= h)
         {
             ll curr_h_index = h;
@@ -51,6 +49,3 @@ int main()
     }
     cout << h_index << endl;
 }
-
-
-
