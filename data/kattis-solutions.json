@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-06T12:18:11.140849+00:00",
+  "fetchedAt": "2026-12-07T02:33:16.311235+00:00",
   "problems": [
     {
       "id": "classy",
@@ -172,7 +172,7 @@
       "id": "baloni",
       "name": "Baloni",
       "link": "https://open.kattis.com/problems/baloni",
-      "difficulty": 2.6,
+      "difficulty": 2.5,
       "category": "2.2a, 1D Array, Medium",
       "languages": [
         "C++"
@@ -326,7 +326,7 @@
       "id": "carvet",
       "name": "Car Vet",
       "link": "https://open.kattis.com/problems/carvet",
-      "difficulty": 7.3,
+      "difficulty": 7.2,
       "category": "3.2n, Backtracking, Harder",
       "languages": [
         "C++"
@@ -744,7 +744,7 @@
       "id": "fenwick",
       "name": "Fenwick Tree",
       "link": "https://open.kattis.com/problems/fenwick",
-      "difficulty": 3.2,
+      "difficulty": 3.1,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
@@ -822,7 +822,7 @@
       "id": "flexible",
       "name": "Flexible Spaces",
       "link": "https://open.kattis.com/problems/flexible",
-      "difficulty": 1.6,
+      "difficulty": 1.7,
       "category": "3.2h, Try All Answers",
       "languages": [
         "C++"
@@ -877,7 +877,7 @@
       "id": "froshweek",
       "name": "Frosh Week",
       "link": "https://open.kattis.com/problems/froshweek",
-      "difficulty": 3.3,
+      "difficulty": 3.2,
       "category": "2.2i, Special Sorting",
       "languages": [
         "C++"
@@ -1526,7 +1526,7 @@
       "id": "railroad",
       "name": "Railroad Map",
       "link": "https://open.kattis.com/problems/railroad",
-      "difficulty": 6.3,
+      "difficulty": 6.2,
       "category": "2.4a, Graph Data Structures",
       "languages": [
         "C++"
@@ -1570,7 +1570,7 @@
       "id": "roadtosavings",
       "name": "Road To Savings",
       "link": "https://open.kattis.com/problems/roadtosavings",
-      "difficulty": 3.7,
+      "difficulty": 3.8,
       "category": "",
       "languages": [
         "C++"
@@ -1862,6 +1862,17 @@
         "C++"
       ],
       "firstAcceptedAt": "2026-08-09T17:48:37+07:00"
+    },
+    {
+      "id": "svada",
+      "name": "Svada",
+      "link": "https://open.kattis.com/problems/svada",
+      "difficulty": 3.7,
+      "category": "3.3b, Bisection and BSTA, E",
+      "languages": [
+        "C++"
+      ],
+      "firstAcceptedAt": "2026-12-07T09:22:59+07:00"
     },
     {
       "id": "sylvester",
