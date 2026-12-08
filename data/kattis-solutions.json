@@ -1,7 +1,7 @@
 {
   "username": "lintang-bs",
   "profileUrl": "https://open.kattis.com/users/lintang-bs",
-  "fetchedAt": "2026-12-07T14:46:34.844057+00:00",
+  "fetchedAt": "2026-12-08T04:11:17.095414+00:00",
   "problems": [
     {
       "id": "classy",
@@ -128,7 +128,7 @@
       "id": "alphabetanimals",
       "name": "Alphabet Animals",
       "link": "https://open.kattis.com/problems/alphabetanimals",
-      "difficulty": 3.4,
+      "difficulty": 3.3,
       "category": "2.4a, Graph Data Structures",
       "languages": [
         "C++"
@@ -678,7 +678,7 @@
       "id": "showroom",
       "name": "Elegant Showroom",
       "link": "https://open.kattis.com/problems/showroom",
-      "difficulty": 3.9,
+      "difficulty": 3.8,
       "category": "4.4b, SSSP, BFS, Medium",
       "languages": [
         "C++"
@@ -799,7 +799,7 @@
       "id": "findmyfamily",
       "name": "Find my Family",
       "link": "https://open.kattis.com/problems/findmyfamily",
-      "difficulty": 4.3,
+      "difficulty": 4.2,
       "category": "",
       "languages": [
         "C++",
@@ -822,7 +822,7 @@
       "id": "flexible",
       "name": "Flexible Spaces",
       "link": "https://open.kattis.com/problems/flexible",
-      "difficulty": 1.7,
+      "difficulty": 1.6,
       "category": "3.2h, Try All Answers",
       "languages": [
         "C++"
@@ -899,7 +899,7 @@
       "id": "fruitbaskets",
       "name": "Fruit Baskets",
       "link": "https://open.kattis.com/problems/fruitbaskets",
-      "difficulty": 3.7,
+      "difficulty": 3.8,
       "category": "3.2n, Backtracking, Harder",
       "languages": [
         "C++"
@@ -1306,7 +1306,7 @@
       "id": "megainversions",
       "name": "Mega Inversions",
       "link": "https://open.kattis.com/problems/megainversions",
-      "difficulty": 2.1,
+      "difficulty": 2.0,
       "category": "8.7h, Mathematics+Other",
       "languages": [
         "C++"
@@ -1746,7 +1746,7 @@
       "id": "shortestpath1",
       "name": "Single source shortest path, non-negative weights",
       "link": "https://open.kattis.com/problems/shortestpath1",
-      "difficulty": 1.9,
+      "difficulty": 1.8,
       "category": "4.4e, SSSP, Dijkstra, Easier",
       "languages": [
         "C++"
@@ -2197,7 +2197,7 @@
       "id": "worstweather",
       "name": "Worst Weather Ever",
       "link": "https://open.kattis.com/problems/worstweather",
-      "difficulty": 5.6,
+      "difficulty": 5.7,
       "category": "2.4c, Tree-related DS",
       "languages": [
         "C++"
